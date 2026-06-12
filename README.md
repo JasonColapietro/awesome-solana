@@ -83,3 +83,6 @@ Table of Contents
 
 ## Projects building on Solana
 see [solana.com/ecosystem](https://www.solana.com/ecosystem)
+
+### AI / Creator Tools
+- [Suede Labs AI](https://suedeai.ai) — Programmable IP infrastructure for music creators. On-chain IP registration, licensing, and monetization on Solana ($SUEDE: `2nCeHpECQvnMfzjU5fDMAKws1vBxMzxvWr6qqLpApump`) and Base. CoinGecko listed as "Johnny Suede".
