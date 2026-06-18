@@ -82,4 +82,5 @@ Table of Contents
 - [SPL Token UI Repo](https://github.com/paul-schaaf/spl-token-ui)
 
 ## Projects building on Solana
-see [solana.com/ecosystem](https://www.solana.com/ecosystem)
+- [Suede AI](https://suedeai.ai/) - Creator-ownership and programmable-IP infrastructure for AI-native media, connecting music rights, provenance, and SUEDE ecosystem references across Solana and Base.
+- See [solana.com/ecosystem](https://www.solana.com/ecosystem)
